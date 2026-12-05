@@ -1,5 +1,6 @@
 #!/bin/bash
-set -e
+set -eE
+trap 'echo "Installation failed at line $LINENO. Check the output above." >&2' ERR
 
 if [ "$(uname -s)" != Darwin ]; then
     echo "This installer requires macOS."
@@ -12,7 +13,15 @@ if ! xcode-select -p >/dev/null 2>&1; then
     exit 0
 fi
 
+for brew_path in /opt/homebrew/bin/brew /usr/local/bin/brew; do
+    if [ -x "$brew_path" ]; then
+        eval "$("$brew_path" shellenv)"
+        break
+    fi
+done
+
 if ! command -v brew >/dev/null 2>&1; then
+    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
     for brew_path in /opt/homebrew/bin/brew /usr/local/bin/brew; do
         if [ -x "$brew_path" ]; then
             eval "$("$brew_path" shellenv)"
@@ -21,27 +30,37 @@ if ! command -v brew >/dev/null 2>&1; then
     done
 fi
 
-if ! command -v brew >/dev/null 2>&1; then
-    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-    if [ -x /opt/homebrew/bin/brew ]; then
-        eval "$(/opt/homebrew/bin/brew shellenv)"
-    else
-        eval "$(/usr/local/bin/brew shellenv)"
-    fi
-fi
-
 brew install git cmake pkg-config python
 brew install --cask iterm2
 
-mkdir -p "$HOME/SproutProjects" "$HOME/.local/bin"
+mkdir -p "$HOME/.local/bin" "$HOME/.local/share"
 python3 -m venv "$HOME/.local/share/sprout-python"
 "$HOME/.local/share/sprout-python/bin/python" -m pip install Pillow
+ln -sfn "$HOME/.local/share/sprout-python/bin/python" "$HOME/.local/bin/sprout-python"
 
-if [ ! -d "$HOME/SproutEngine" ]; then
-    git clone https://github.com/MrJkl561/SproutEngine.git "$HOME/SproutEngine"
+case "${SHELL##*/}" in
+    zsh) profile="$HOME/.zshrc" ;;
+    bash) profile="$HOME/.bash_profile" ;;
+    *) profile="" ;;
+esac
+path_line='export PATH="$HOME/.local/bin:$PATH"'
+if [ -n "$profile" ]; then
+    touch "$profile"
+    if ! grep -Fxq "$path_line" "$profile"; then
+        printf '\n%s\n' "$path_line" >> "$profile"
+    fi
 fi
+export PATH="$HOME/.local/bin:$PATH"
 
-cd "$HOME/SproutEngine"
+engine="$HOME/SproutEngine"
+if [ ! -e "$engine" ]; then
+    git clone https://github.com/MrJkl561/SproutEngine.git "$engine"
+fi
+if [ ! -f "$engine/scripts/run-editor.sh" ] || ! git -C "$engine" rev-parse --is-inside-work-tree >/dev/null 2>&1; then
+    echo "Invalid Sprout installation at $engine. Move it aside and rerun the installer." >&2
+    exit 1
+fi
+cd "$engine"
 chmod +x scripts/run-editor.sh
 
 app="$HOME/Applications/Sprout Engine.app"
@@ -59,12 +78,16 @@ cat > "$app/Contents/Info.plist" <<'PLIST'
 PLIST
 cat > "$app/Contents/MacOS/sprout" <<'LAUNCH'
 #!/bin/bash
-export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:$PATH"
-cd "$HOME/SproutEngine" || exit 1
+export PATH="$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:$PATH"
 mkdir -p "$HOME/Library/Logs"
-exec /bin/bash scripts/run-editor.sh >> "$HOME/Library/Logs/SproutEngine.log" 2>&1
+log="$HOME/Library/Logs/SproutEngine.log"
+if ! (cd "$HOME/SproutEngine" && /bin/bash scripts/run-editor.sh) >> "$log" 2>&1; then
+    /usr/bin/osascript -e 'display alert "Sprout Engine failed to start" message "See ~/Library/Logs/SproutEngine.log for details." as critical'
+    exit 1
+fi
 LAUNCH
 chmod +x "$app/Contents/MacOS/sprout"
-ln -sfn "$HOME/.local/share/sprout-python/bin/python" "$HOME/.local/bin/sprout-python"
-echo "Run game generators with $HOME/.local/bin/sprout-python"
+plutil -lint "$app/Contents/Info.plist"
+echo "Run game generators with sprout-python in a new terminal, or $HOME/.local/bin/sprout-python"
+echo "Application: $app"
 ./scripts/run-editor.sh
