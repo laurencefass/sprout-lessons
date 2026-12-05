@@ -1,0 +1,928 @@
+{
+  "format": "sprout-editor-scene",
+  "version": 1,
+  "root": {
+    "type": "Node2D",
+    "name": "Tutorial",
+    "properties": {},
+    "children": [
+      {
+        "type": "Panel",
+        "name": "Background",
+        "properties": {
+          "position": [
+            0,
+            0
+          ],
+          "size": [
+            1100,
+            720
+          ],
+          "color": [
+            19,
+            28,
+            44,
+            255
+          ],
+          "corner_radius": 0
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Sidebar",
+        "properties": {
+          "position": [
+            0,
+            0
+          ],
+          "size": [
+            220,
+            720
+          ],
+          "color": [
+            27,
+            40,
+            59,
+            255
+          ],
+          "corner_radius": 0
+        },
+        "children": []
+      },
+      {
+        "type": "Label",
+        "name": "Brand",
+        "properties": {
+          "position": [
+            20,
+            18
+          ],
+          "text": "C++ TUTORIAL",
+          "font_size": 24,
+          "color": [
+            235,
+            242,
+            250,
+            255
+          ]
+        },
+        "children": []
+      },
+      {
+        "type": "Label",
+        "name": "Subtitle",
+        "properties": {
+          "position": [
+            20,
+            50
+          ],
+          "text": "Interactive lessons",
+          "font_size": 16,
+          "color": [
+            163,
+            185,
+            205,
+            255
+          ]
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "CodeBackground",
+        "properties": {
+          "position": [
+            245,
+            130
+          ],
+          "size": [
+            830,
+            225
+          ],
+          "color": [
+            10,
+            18,
+            30,
+            255
+          ],
+          "corner_radius": 8
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "DemoBackground",
+        "properties": {
+          "position": [
+            245,
+            375
+          ],
+          "size": [
+            830,
+            255
+          ],
+          "color": [
+            28,
+            43,
+            63,
+            255
+          ],
+          "corner_radius": 8
+        },
+        "children": []
+      },
+      {
+        "type": "Label",
+        "name": "Heading",
+        "properties": {
+          "position": [
+            245,
+            20
+          ],
+          "text": "",
+          "font_size": 32,
+          "color": [
+            235,
+            242,
+            250,
+            255
+          ]
+        },
+        "children": []
+      },
+      {
+        "type": "Label",
+        "name": "Description",
+        "properties": {
+          "position": [
+            245,
+            70
+          ],
+          "text": "",
+          "font_size": 20,
+          "color": [
+            163,
+            185,
+            205,
+            255
+          ]
+        },
+        "children": []
+      },
+      {
+        "type": "Label",
+        "name": "Code",
+        "properties": {
+          "position": [
+            265,
+            148
+          ],
+          "text": "",
+          "font_size": 20,
+          "color": [
+            235,
+            242,
+            250,
+            255
+          ]
+        },
+        "children": []
+      },
+      {
+        "type": "Label",
+        "name": "Value",
+        "properties": {
+          "position": [
+            265,
+            390
+          ],
+          "text": "",
+          "font_size": 20,
+          "color": [
+            235,
+            242,
+            250,
+            255
+          ]
+        },
+        "children": []
+      },
+      {
+        "type": "Button",
+        "name": "ActionA",
+        "properties": {
+          "position": [
+            245,
+            650
+          ],
+          "size": [
+            240,
+            48
+          ],
+          "text": "Action A",
+          "font_size": 18,
+          "color": [
+            43,
+            65,
+            90,
+            255
+          ],
+          "text_color": [
+            235,
+            242,
+            250,
+            255
+          ],
+          "corner_radius": 6
+        },
+        "children": []
+      },
+      {
+        "type": "Button",
+        "name": "ActionB",
+        "properties": {
+          "position": [
+            500,
+            650
+          ],
+          "size": [
+            240,
+            48
+          ],
+          "text": "Action B",
+          "font_size": 18,
+          "color": [
+            43,
+            65,
+            90,
+            255
+          ],
+          "text_color": [
+            235,
+            242,
+            250,
+            255
+          ],
+          "corner_radius": 6
+        },
+        "children": []
+      },
+      {
+        "type": "Button",
+        "name": "Nav0",
+        "properties": {
+          "position": [
+            12,
+            85
+          ],
+          "size": [
+            196,
+            40
+          ],
+          "text": "01  Variables",
+          "font_size": 18,
+          "color": [
+            43,
+            65,
+            90,
+            255
+          ],
+          "text_color": [
+            235,
+            242,
+            250,
+            255
+          ],
+          "corner_radius": 6
+        },
+        "children": []
+      },
+      {
+        "type": "Button",
+        "name": "Nav1",
+        "properties": {
+          "position": [
+            12,
+            131
+          ],
+          "size": [
+            196,
+            40
+          ],
+          "text": "02  Types",
+          "font_size": 18,
+          "color": [
+            43,
+            65,
+            90,
+            255
+          ],
+          "text_color": [
+            235,
+            242,
+            250,
+            255
+          ],
+          "corner_radius": 6
+        },
+        "children": []
+      },
+      {
+        "type": "Button",
+        "name": "Nav2",
+        "properties": {
+          "position": [
+            12,
+            177
+          ],
+          "size": [
+            196,
+            40
+          ],
+          "text": "03  Operators",
+          "font_size": 18,
+          "color": [
+            43,
+            65,
+            90,
+            255
+          ],
+          "text_color": [
+            235,
+            242,
+            250,
+            255
+          ],
+          "corner_radius": 6
+        },
+        "children": []
+      },
+      {
+        "type": "Button",
+        "name": "Nav3",
+        "properties": {
+          "position": [
+            12,
+            223
+          ],
+          "size": [
+            196,
+            40
+          ],
+          "text": "04  Conditionals",
+          "font_size": 18,
+          "color": [
+            43,
+            65,
+            90,
+            255
+          ],
+          "text_color": [
+            235,
+            242,
+            250,
+            255
+          ],
+          "corner_radius": 6
+        },
+        "children": []
+      },
+      {
+        "type": "Button",
+        "name": "Nav4",
+        "properties": {
+          "position": [
+            12,
+            269
+          ],
+          "size": [
+            196,
+            40
+          ],
+          "text": "05  Loops",
+          "font_size": 18,
+          "color": [
+            43,
+            65,
+            90,
+            255
+          ],
+          "text_color": [
+            235,
+            242,
+            250,
+            255
+          ],
+          "corner_radius": 6
+        },
+        "children": []
+      },
+      {
+        "type": "Button",
+        "name": "Nav5",
+        "properties": {
+          "position": [
+            12,
+            315
+          ],
+          "size": [
+            196,
+            40
+          ],
+          "text": "06  Functions",
+          "font_size": 18,
+          "color": [
+            43,
+            65,
+            90,
+            255
+          ],
+          "text_color": [
+            235,
+            242,
+            250,
+            255
+          ],
+          "corner_radius": 6
+        },
+        "children": []
+      },
+      {
+        "type": "Button",
+        "name": "Nav6",
+        "properties": {
+          "position": [
+            12,
+            361
+          ],
+          "size": [
+            196,
+            40
+          ],
+          "text": "07  Arrays",
+          "font_size": 18,
+          "color": [
+            43,
+            65,
+            90,
+            255
+          ],
+          "text_color": [
+            235,
+            242,
+            250,
+            255
+          ],
+          "corner_radius": 6
+        },
+        "children": []
+      },
+      {
+        "type": "Button",
+        "name": "Nav7",
+        "properties": {
+          "position": [
+            12,
+            407
+          ],
+          "size": [
+            196,
+            40
+          ],
+          "text": "08  Classes",
+          "font_size": 18,
+          "color": [
+            43,
+            65,
+            90,
+            255
+          ],
+          "text_color": [
+            235,
+            242,
+            250,
+            255
+          ],
+          "corner_radius": 6
+        },
+        "children": []
+      },
+      {
+        "type": "Button",
+        "name": "Nav8",
+        "properties": {
+          "position": [
+            12,
+            453
+          ],
+          "size": [
+            196,
+            40
+          ],
+          "text": "09  Encapsulation",
+          "font_size": 18,
+          "color": [
+            43,
+            65,
+            90,
+            255
+          ],
+          "text_color": [
+            235,
+            242,
+            250,
+            255
+          ],
+          "corner_radius": 6
+        },
+        "children": []
+      },
+      {
+        "type": "Button",
+        "name": "Nav9",
+        "properties": {
+          "position": [
+            12,
+            499
+          ],
+          "size": [
+            196,
+            40
+          ],
+          "text": "10  Inheritance",
+          "font_size": 18,
+          "color": [
+            43,
+            65,
+            90,
+            255
+          ],
+          "text_color": [
+            235,
+            242,
+            250,
+            255
+          ],
+          "corner_radius": 6
+        },
+        "children": []
+      },
+      {
+        "type": "Button",
+        "name": "Nav10",
+        "properties": {
+          "position": [
+            12,
+            545
+          ],
+          "size": [
+            196,
+            40
+          ],
+          "text": "11  Polymorphism",
+          "font_size": 18,
+          "color": [
+            43,
+            65,
+            90,
+            255
+          ],
+          "text_color": [
+            235,
+            242,
+            250,
+            255
+          ],
+          "corner_radius": 6
+        },
+        "children": []
+      },
+      {
+        "type": "Button",
+        "name": "Nav11",
+        "properties": {
+          "position": [
+            12,
+            591
+          ],
+          "size": [
+            196,
+            40
+          ],
+          "text": "12  Composition",
+          "font_size": 18,
+          "color": [
+            43,
+            65,
+            90,
+            255
+          ],
+          "text_color": [
+            235,
+            242,
+            250,
+            255
+          ],
+          "corner_radius": 6
+        },
+        "children": []
+      },
+      {
+        "type": "Button",
+        "name": "Nav12",
+        "properties": {
+          "position": [
+            12,
+            637
+          ],
+          "size": [
+            196,
+            40
+          ],
+          "text": "13  Events",
+          "font_size": 18,
+          "color": [
+            43,
+            65,
+            90,
+            255
+          ],
+          "text_color": [
+            235,
+            242,
+            250,
+            255
+          ],
+          "corner_radius": 6
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Object0",
+        "properties": {
+          "position": [
+            -200,
+            -200
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            58,
+            157,
+            230,
+            255
+          ],
+          "corner_radius": 8
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Object1",
+        "properties": {
+          "position": [
+            -200,
+            -200
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            58,
+            157,
+            230,
+            255
+          ],
+          "corner_radius": 8
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Object2",
+        "properties": {
+          "position": [
+            -200,
+            -200
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            58,
+            157,
+            230,
+            255
+          ],
+          "corner_radius": 8
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Object3",
+        "properties": {
+          "position": [
+            -200,
+            -200
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            58,
+            157,
+            230,
+            255
+          ],
+          "corner_radius": 8
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Object4",
+        "properties": {
+          "position": [
+            -200,
+            -200
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            58,
+            157,
+            230,
+            255
+          ],
+          "corner_radius": 8
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Object5",
+        "properties": {
+          "position": [
+            -200,
+            -200
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            58,
+            157,
+            230,
+            255
+          ],
+          "corner_radius": 8
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Object6",
+        "properties": {
+          "position": [
+            -200,
+            -200
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            58,
+            157,
+            230,
+            255
+          ],
+          "corner_radius": 8
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Object7",
+        "properties": {
+          "position": [
+            -200,
+            -200
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            58,
+            157,
+            230,
+            255
+          ],
+          "corner_radius": 8
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Object8",
+        "properties": {
+          "position": [
+            -200,
+            -200
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            58,
+            157,
+            230,
+            255
+          ],
+          "corner_radius": 8
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Object9",
+        "properties": {
+          "position": [
+            -200,
+            -200
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            58,
+            157,
+            230,
+            255
+          ],
+          "corner_radius": 8
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Object10",
+        "properties": {
+          "position": [
+            -200,
+            -200
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            58,
+            157,
+            230,
+            255
+          ],
+          "corner_radius": 8
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Object11",
+        "properties": {
+          "position": [
+            -200,
+            -200
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            58,
+            157,
+            230,
+            255
+          ],
+          "corner_radius": 8
+        },
+        "children": []
+      }
+    ],
+    "script": "Tutorial"
+  }
+}

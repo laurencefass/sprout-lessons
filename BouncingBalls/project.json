@@ -1,0 +1,10 @@
+{
+  "name": "BouncingBalls",
+  "width": 800,
+  "height": 500,
+  "main_scene": "scenes/main.scene.json",
+  "export_targets": [
+    "linux",
+    "windows"
+  ]
+}

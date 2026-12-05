@@ -1,0 +1,10 @@
+{
+  "name": "CppTutorial",
+  "width": 1100,
+  "height": 720,
+  "main_scene": "scenes/main.scene.json",
+  "export_targets": [
+    "linux",
+    "windows"
+  ]
+}

@@ -1,0 +1,1182 @@
+{
+  "format": "sprout-editor-scene",
+  "version": 1,
+  "root": {
+    "type": "CanvasLayer",
+    "name": "BouncingBalls",
+    "script": "BouncingBalls",
+    "properties": {},
+    "children": [
+      {
+        "type": "Panel",
+        "name": "Background",
+        "properties": {
+          "position": [
+            0,
+            0
+          ],
+          "size": [
+            800,
+            500
+          ],
+          "color": [
+            20,
+            30,
+            45,
+            255
+          ],
+          "corner_radius": 0
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Floor",
+        "properties": {
+          "position": [
+            0,
+            460
+          ],
+          "size": [
+            800,
+            40
+          ],
+          "color": [
+            65,
+            85,
+            105,
+            255
+          ],
+          "corner_radius": 0
+        },
+        "children": []
+      },
+      {
+        "type": "Label",
+        "name": "Instructions",
+        "properties": {
+          "position": [
+            20,
+            20
+          ],
+          "text": "Click anywhere to drop a ball",
+          "font_size": 22
+        },
+        "children": []
+      },
+      {
+        "type": "Label",
+        "name": "BallCount",
+        "properties": {
+          "position": [
+            620,
+            20
+          ],
+          "text": "Balls: 0",
+          "font_size": 22
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball0",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball1",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball2",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball3",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball4",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball5",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball6",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball7",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball8",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball9",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball10",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball11",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball12",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball13",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball14",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball15",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball16",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball17",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball18",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball19",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball20",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball21",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball22",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball23",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball24",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball25",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball26",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball27",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball28",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball29",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball30",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball31",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball32",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball33",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball34",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball35",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball36",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball37",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball38",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball39",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball40",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball41",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball42",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball43",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball44",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball45",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball46",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball47",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball48",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      },
+      {
+        "type": "Panel",
+        "name": "Ball49",
+        "properties": {
+          "position": [
+            -100,
+            -100
+          ],
+          "size": [
+            40,
+            40
+          ],
+          "color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "corner_radius": 20
+        },
+        "children": []
+      }
+    ]
+  }
+}
