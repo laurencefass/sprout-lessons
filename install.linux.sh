@@ -1,6 +1,6 @@
 #!/bin/bash
-
-set -e
+set -Ee
+trap 'echo "Installation failed at line $LINENO" >&2' ERR
 
 sudo apt update
 sudo apt install -y \
@@ -16,7 +16,12 @@ if [ ! -d SproutEngine ]; then
     git clone https://github.com/MrJkl561/SproutEngine.git
 fi
 
-mkdir -p "$HOME/SproutProjects" "$HOME/.local/share/applications"
+if [ ! -f "$HOME/SproutEngine/scripts/run-editor.sh" ]; then
+    echo "Invalid Sprout Engine installation: $HOME/SproutEngine" >&2
+    exit 1
+fi
+
+mkdir -p "$HOME/.local/share/applications"
 cd "$HOME/SproutEngine"
 chmod +x scripts/run-editor.sh
 
